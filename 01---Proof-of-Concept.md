@@ -13,3 +13,14 @@ Chrome and Firefox treat parallax differently.
 
 
 * **Calculating the `scrollWidth` value for the parent element**
+  - Chrome is in two minds about how parallax elements should affect `scrollWidth`. For values of `translateZ` less than a certain cut-off point, the width of an element has an exaggerated influence on `scrollWidth`. These elements must be shorter than the background, so they cannot reach the edge of the parent when the parent is fully scrolled. For values of `translateZ` greater than the cut-off point, the width of the child element has no effect on the `scrollWidth`, so its right end of a wide child can remain hidden when the parent element is fully scrolled.
+  - The cut-off point for Chrome depends on:
+    + The `y` value of the `perspective-origin` CSS rule for the parent
+    + The height of the parent element
+  - Firefox calculates the `scrollWidth` of the parent, so that the rightmost edge of the rightmost child element will coincide with the right edge of the parent at its maximum scroll.
+
+See [this stackoverflow question](https://stackoverflow.com/questions/66605097) for more details of the `scrollWidth` issue.
+
+[Here](https://lexogram.com/parallax/) is a barebones demo of how these issues can be solved for a given `y` value of the `perspective-origin` CSS rule for the parent.
+
+
