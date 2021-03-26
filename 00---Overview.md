@@ -6,4 +6,12 @@ Stevan Živadinović [writes](https://www.creativebloq.com/javascript/building-p
 
 # Aim
 
-The aim of this project is to provide a platform for side-scrolling stories with parallax.
+The aim of this project is to provide a platform for side-scrolling stories with parallax. The initial target audience is young children to whom their parents have entrusted a smartphone or tablet, in the hope that they will remain quietly occupied for hours.
+
+In the first instance, the focus will be on:  
+* ensuring that display is similar on all tested browsers and devices.
+
+Subsequently, we will be adding:  
+* decoupled scrolling, so that young users cannot simply scroll wildly from one end of the strip to the other, but must pause at each page
+* interactivity (animations, text labels and audio)
+* branching story paths for "choose your own adventure" games for older readers
