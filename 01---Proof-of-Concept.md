@@ -21,6 +21,10 @@ Chrome and Firefox treat parallax differently.
 
 See [this stackoverflow question](https://stackoverflow.com/questions/66605097) for more details of the `scrollWidth` issue.
 
-[Here](https://lexogram.com/parallax/) is a barebones demo of how these issues can be solved for a given `y` value of the `perspective-origin` CSS rule for the parent.
+[Here](https://lexogram.com/parallax/) is a barebones demo of how these issues can be solved for a given `y` value of the `perspective-origin` CSS rule for the parent. 
+
+This demo uses JavaScript to do two things:
+* Calculate the left edge and the width of each child &lt;div&gt;, so that they appear correctly at maximum scroll on all tested browsers
+* Adjust the scale of the images relative to the height of the viewport, so that the whole scene maintains its aspect-ratio regardless of the width and height of the window.
 
 
