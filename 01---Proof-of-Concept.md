@@ -1,6 +1,6 @@
 # Initial Tests
 
-Before starting any actual development, I created many barebones test pages, to be sure that I had understood how parallax works. Here are the polished versions of these tests:
+Before starting any actual development, I created many simple test pages, to be sure that I had understood how parallax works. Here are the polished versions of these tests:
 <dl>
   <dt>
     <a href="https://lexogram.com/parallax/tests/poc.html">
@@ -71,7 +71,7 @@ Chrome and Firefox treat parallax differently.
 
 See [this stackoverflow question](https://stackoverflow.com/questions/66605097) for more details of the `scrollWidth` issue.
 
-[Here is a proof-of-concept demo](https://lexogram.com/parallax/) that shows how these issues can be solved for a given `y` value of the `perspective-origin` CSS rule for the parent. 
+[Here is a demo](https://lexogram.com/parallax/) that shows how these issues can be solved for a given `y` value of the `perspective-origin` CSS rule for the parent. 
 
 This demo uses JavaScript to do two things:
 * Calculate the left edge and the width of each child &lt;div&gt;, so that they appear correctly at maximum scroll on all tested browsers
