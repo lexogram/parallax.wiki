@@ -1,4 +1,48 @@
-# Parallax in different browsers
+# Initial Tests
+
+Before starting any actual development, I created many barebones test pages, to be sure that I had understood how parallax works. Here are the polished versions of these tests:
+<dl>
+  <dt>
+    <a href="https://lexogram.com/parallax/tests/poc.html">
+     Proof of Concept
+    </a>
+   </dt>
+  <dd>
+    Minimal HTML and CSS to create a parallax effect
+  </dd>
+  <dt>
+    <a href="https://lexogram.com/parallax/tests/model.html">
+     Model
+    </a>
+   </dt>
+  <dd>
+    Creates:
+    <ul>
+      <li>A parent &lt;main&gt; element with the CSS rules <code>{ ...; perspective: 100px;perspective-origin: 49.5% 44.4%; }</code></li>
+      <li>A child &lt;div&gt; 1.5x as wide as it is high, with a 3x2 squares, to show what is being scrolled</li>
+      <li>A series of elements with progressively greater values for <code>translateZ()</code></li>
+    </ul>
+    Note that the <code>perspective-origin</code> is <em>not</em> centred at <code>50% 50%</code>. See below.
+  </dd>
+  <dt>
+    <a href="https://lexogram.com/parallax/tests/poc.html">
+     Proof of Concept
+    </a>
+   </dt>
+  <dd>
+    Minimal HTML and CSS to create a parallax effect
+  </dd>
+  <dt>
+    <a href="https://lexogram.com/parallax/tests/widths.html">
+     Demo of Optimal Widths for <code>scrollWidth</code> in Different Browsers
+    </a>
+   </dt>
+  <dd>
+    As described below, Chrome and Firefox use different strategies to calculate the <code>scrollWidth</code> of the parent element. This demo uses value selected by trial and error to give a consistent cross-browser experience.
+  </dd>
+</dl>
+
+# Parallax in Different Browsers
 
 Parallax is created by:
 
