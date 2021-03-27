@@ -26,11 +26,17 @@ Before starting any actual development, I created many barebones test pages, to 
   </dd>
   <dt>
     <a href="https://lexogram.com/parallax/tests/poc.html">
-     Proof of Concept
+     Scaled Model
     </a>
    </dt>
   <dd>
-    Minimal HTML and CSS to create a parallax effect
+    As above, but the <code>transform</code> rules for the child elements also contain a <code>scale</code> factor, so that all elements appear (more or less) the same size after their translation. However, the value of <code>perspective-origin</code> is <em>not</em> centred at <code>50% 50%</code>. The precise values chosen place all the children on top of each othor (as near as is possible). For Firefox, the rule...<pre>
+@supports (-moz-appearance:none) {
+  div.three-d {
+    bottom: 49.3%; /* instead of 50% */
+  }
+}
+</pre>...corrects the placement of the layers.
   </dd>
   <dt>
     <a href="https://lexogram.com/parallax/tests/widths.html">
